@@ -1,16 +1,16 @@
 <h1 align="center">Hi, I'm Aaron Miller 👋</h1>
-<h3 align="center">Full-stack developer &amp; agentic-AI engineer — I ship real developer tools, not demos.</h3>
+<h3 align="center">Full-stack &amp; agentic-AI engineer · 8+ years · Seattle, WA</h3>
+<p align="center"><i>I ship AI that works and systems that don't break at 3am.</i></p>
 
 <p align="center">
-  <a href="mailto:aaaronmiller@gmail.com"><img src="https://img.shields.io/badge/Email-aaaronmiller%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://aaaronmiller.github.io/website/"><img src="https://img.shields.io/badge/Portfolio-Live-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <!-- TODO Aaron: replace the # below with your real LinkedIn URL -->
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Add%20your%20URL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://linkedin.com/in/aaaronmiller"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:aaaronmiller@gmail.com"><img src="https://img.shields.io/badge/Email-aaaronmiller%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-I build at the intersection of **full-stack software** and **agentic AI** — LLM orchestration, RAG-based memory, browser-automation pipelines, and the systems-level glue that makes coding agents reliable. Most of what's below is original tooling I use and maintain daily.
+Engineer by trade, problem-solver by compulsion. I build at the intersection of **full-stack software** and **agentic AI** — multi-agent orchestration, RAG-based memory, browser-automation pipelines, and the systems-level glue that makes coding agents reliable. From AI agents that orchestrate themselves to IoT products shipped on hardware. Most of what's below is original tooling I use and maintain daily.
 
 ### 🛠️ Tech
 
